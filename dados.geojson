@@ -1,0 +1,15 @@
+{
+"type": "FeatureCollection",
+"features": [
+{
+"type": "Feature",
+"properties": {
+"nome": "Centro"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [-37.07, -10.9]
+}
+}
+]
+}
